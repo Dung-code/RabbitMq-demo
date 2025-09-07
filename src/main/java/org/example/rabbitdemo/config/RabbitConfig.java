@@ -1,4 +1,4 @@
-package org.example.rebbitdemo.config;
+package org.example.rabbitdemo.config;
 
 import org.springframework.amqp.core.*;
 import org.springframework.context.annotation.Bean;

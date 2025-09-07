@@ -11,7 +11,17 @@ spring:
   # Logging cho dễ xem demo
   main:
     banner-mode: "off"
-
+  api-docs:
+    enabled: true
+    path: /v3/api-docs
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui
+    display-request-duration: true
+    deep-linking: true
+    try-it-out-enabled: true
+    tags-sorter: alpha
+    operations-sorter: alpha
 logging:
   level:
     root: INFO
