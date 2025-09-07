@@ -1,0 +1,18 @@
+spring:
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+    # Bật publisher confirm + return (để nhìn message "mồ côi")
+    publisher-confirm-type: correlated
+    publisher-returns: true
+
+  # Logging cho dễ xem demo
+  main:
+    banner-mode: "off"
+
+logging:
+  level:
+    root: INFO
+    org.springframework.amqp: INFO
